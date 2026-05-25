@@ -1,0 +1,67 @@
+{
+  "paintings": [
+    {
+      "id": "1",
+      "title": "Звездная ночь",
+      "artist": "Винсент Ван Гог",
+      "description": "Одна из самых известных картин голландского художника-постимпрессиониста Винсента Ван Гога. Написана в июне 1889 года. На ней изображён вид из восточного окна спальни Ван Гога в Сен-Реми-де-Прованс.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+    },
+    {
+      "id": "2",
+      "title": "Постоянство памяти",
+      "artist": "Сальвадор Дали",
+      "description": "Знаменитая работа Дали с мягкими часами. Написана в 1931 году. Является символом текучести времени и относительности пространства.",
+      "url": "https://upload.wikimedia.org/wikipedia/en/d/dd/The_Persistence_of_Memory.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Мона Лиза",
+      "artist": "Леонардо да Винчи",
+      "description": "Портрет госпожи Лизы дель Джокондо, написанный итальянским художником Леонардо да Винчи около 1503—1505 года. Одно из самых известных произведений живописи.",
+      "url": "https://248006.selcdn.ru/main/iblock/448/44852e4f64d0ee386f4c9c58862f945c/cbbb437b8c259c75fee976597a40d187.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Крик",
+      "artist": "Эдвард Мунк",
+      "description": "Созданная в промежутке между 1893 и 1910 годами серия картин Мунка. Она стала прообразом экспрессионизма и одним из самых узнаваемых образов в истории искусства.",
+      "url": "https://248006.selcdn.ru/main/iblock/42a/42a3225a3156611e0d2db937766f3999/bfeed951303ab873a67a8aea4d555d84.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Девушка с жемчужной серёжкой",
+      "artist": "Ян Вермеер",
+      "description": "Часто называемая северной Моной Лизой, эта картина Вермеера является вершиной голландского золотого века.",
+      "url": "https://aif-s3.aif.ru/images/019/981/cf23d1c132952c9139644f82fe61b519.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Сотворение Адама",
+      "artist": "Микеланджело",
+      "description": "Фреска Микеланджело, написанная около 1511 года на потолке Сикстинской капеллы. Иллюстрирует библейский сюжет создания человека Богом.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg/1280px-Michelangelo_-_Creation_of_Adam_%28cropped%29.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Поцелуй",
+      "artist": "Густав Климт",
+      "description": "Самая известная работа Климта, написанная в его 'золотой период'. Картина воплощает символизм и романтизм начала XX века.",
+      "url": "https://www.theartnewspaper.ru/media/images/01_yYll8go.width-1290.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Большая волна в Канагаве",
+      "artist": "Кацусика Хокусай",
+      "description": "Цветная гравюра на дереве японского художника Кацусики Хокусая. Первое произведение из серии 'Тридцать шесть видов Фудзи'.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Tsunami_by_hokusai_19th_century.jpg/1280px-Tsunami_by_hokusai_19th_century.jpg"
+    },
+    {
+      "id": "9",
+      "title": "Рождение Венеры",
+      "artist": "Сандро Боттичелли",
+      "description": "Картина итальянского художника Сандро Боттичелли. На ней изображена богиня Венера, выходящая из морской пены.",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/1280px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg"
+    }
+  ]
+}
